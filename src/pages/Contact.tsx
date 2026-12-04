@@ -1,3 +1,4 @@
+import PageHero from '../components/PageHero'
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { Phone, Mail, MapPin, Clock, MessageCircle, CheckCircle2, AlertCircle, Facebook, Instagram, Linkedin } from 'lucide-react'
@@ -55,13 +56,7 @@ export default function Contact() {
 
   return (
     <>
-      <section className="bg-charcoal py-20">
-        <div className="mx-auto max-w-7xl px-5">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-brand">Contact</p>
-          <h1 className="max-w-3xl font-display text-5xl font-semibold text-white md:text-6xl">Get in touch with our team</h1>
-          <p className="mt-6 max-w-2xl leading-relaxed text-neutral-300">For project inquiries, site visits or general questions, contact Muloks Builders using any of the options below.</p>
-        </div>
-      </section>
+      <PageHero eyebrow="Contact" title="Get in touch with our team" intro="For project inquiries, site visits or general questions, contact Muloks Builders using any of the options below." image="hero-contact" fallback="renovation" />
 
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 lg:grid-cols-2">
         <div className="space-y-8">

@@ -1,3 +1,4 @@
+import PageHero from '../components/PageHero'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, MapPin, Info } from 'lucide-react'
@@ -11,13 +12,7 @@ export default function Projects() {
 
   return (
     <>
-      <section className="bg-charcoal py-20">
-        <div className="mx-auto max-w-7xl px-5">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-brand">Projects</p>
-          <h1 className="max-w-3xl font-display text-5xl font-semibold text-white md:text-6xl">Project Portfolio</h1>
-          <p className="mt-6 max-w-2xl leading-relaxed text-neutral-300">A view of the residential, commercial, industrial, renovation and infrastructure work we are equipped to deliver.</p>
-        </div>
-      </section>
+      <PageHero eyebrow="Projects" title="Project Portfolio" intro="A view of the residential, commercial, industrial, renovation and infrastructure work we are equipped to deliver." image="hero-projects" fallback="commercial" />
 
       <div className="mx-auto max-w-7xl px-5 py-12">
         <div className="mb-8 flex gap-3 border-l-4 border-brand bg-mist p-4 text-sm text-neutral-600">

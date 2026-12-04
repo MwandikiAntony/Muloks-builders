@@ -28,8 +28,10 @@ export default function ProjectDetail() {
 
   return (
     <>
-      <section className="bg-charcoal py-16">
-        <div className="mx-auto max-w-7xl px-5">
+      <section className="relative overflow-hidden bg-charcoal py-16">
+        <Img name={`${project.slug}-1`} fallback={project.image} alt="" eager className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/85 to-charcoal/50" />
+        <div className="relative mx-auto max-w-7xl px-5">
           <Link to="/projects" className="mb-6 inline-flex items-center gap-2 text-sm text-neutral-300 hover:text-brand"><ArrowLeft size={16} />All projects</Link>
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-brand">{project.category}</p>
           <h1 className="mt-2 max-w-3xl font-display text-4xl font-semibold text-white md:text-6xl">{project.name}</h1>

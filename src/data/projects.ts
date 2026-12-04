@@ -55,23 +55,5 @@ export const projects: Project[] = [
     features: ['Restored facade', 'Modernized electrical and plumbing', 'Reconfigured office layout', 'Improved natural light'],
     challenge: 'Staff needed to keep working throughout the refurbishment.',
     solution: 'Work was sequenced floor by floor with clear dust and noise controls.'
-  },
-  {
-    slug: 'estate-access-road-and-drainage', name: 'Estate Access Road and Drainage', category: 'Infrastructure', location: 'Location to be confirmed', image: 'civil', status,
-    summary: 'Access road, stormwater drainage and paving serving a new residential estate.',
-    overview: 'A sample civil works package showing earthworks, road base, drainage and paving coordinated with estate development.',
-    scope: ['Earthworks and excavation', 'Road base and surfacing', 'Stormwater drains and culverts', 'Paving and kerbing'],
-    features: ['Properly graded carriageway', 'Culverts sized for peak flow', 'Pedestrian walkways', 'Durable road surfacing'],
-    challenge: 'Seasonal rain threatened excavation and compaction quality.',
-    solution: 'Works were programmed around the dry season, with temporary drainage in place.'
-  },
-  {
-    slug: 'riverside-townhouse-development', name: 'Riverside Townhouse Development', category: 'Residential', location: 'Location to be confirmed', image: 'building', status,
-    summary: 'A row of townhouses combining compact footprints with generous interior space.',
-    overview: 'A sample townhouse project illustrating repeatable construction methods that control cost and quality across units.',
-    scope: ['Shared foundations and party walls', 'Roofing and structural works', 'Kitchen and bathroom installations', 'Landscaping and boundary works'],
-    features: ['Repeatable unit design', 'Private courtyards', 'Efficient service layouts', 'Consistent finishes across units'],
-    challenge: 'Keeping finish quality consistent across every unit in the row.',
-    solution: 'Standard details and a staged inspection checklist were applied to each house.'
   }
 ]

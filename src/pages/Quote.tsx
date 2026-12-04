@@ -178,7 +178,7 @@ export default function Quote() {
 
         <div>
           <label className={label} htmlFor="file">Architectural drawings or project documents (optional)</label>
-          <input id="file" type="file" accept=".pdf,.dwg,.png,.jpg,.jpeg,.doc,.docx,.xls,.xlsx" className="field" onChange={(e) => onFile(e.target.files?.[0] ?? null)} />
+          <input id="file" type="file" accept=".pdf,.dwg,.jpg,.png,.jpeg,.doc,.docx,.xls,.xlsx" className="field" onChange={(e) => onFile(e.target.files?.[0] ?? null)} />
         </div>
 
         <div>

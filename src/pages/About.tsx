@@ -1,3 +1,4 @@
+import PageHero from '../components/PageHero'
 import { Link } from 'react-router-dom'
 import { Target, Eye } from 'lucide-react'
 
@@ -6,12 +7,7 @@ const values = ['Integrity', 'Quality', 'Professionalism', 'Safety', 'Accountabi
 export default function About() {
   return (
     <>
-      <section className="bg-charcoal py-20">
-        <div className="mx-auto max-w-7xl px-5">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-brand">About Us</p>
-          <h1 className="max-w-3xl font-display text-5xl font-semibold text-white md:text-6xl">Building with Purpose. Constructing with Integrity.</h1>
-        </div>
-      </section>
+      <PageHero eyebrow="About Us" title="Building with Purpose. Constructing with Integrity." image="hero-about" fallback="design" />
 
       <section className="mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-2">
         <div className="space-y-4 leading-relaxed text-neutral-600">
