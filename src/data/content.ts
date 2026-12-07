@@ -2,7 +2,7 @@ export const company = {
   name: 'Muloks Builders',
   phone: '+254 729 238 542',
   whatsapp: '254729238542',
-  email: 'info@example.com',
+  email: 'paulmuloi1985@gmail.com',
   address: 'Office address to be provided',
   hours: 'Monday to Friday, 8:00 to 17:00'
 }
